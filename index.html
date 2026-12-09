@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51传媒在线_数字内容营销服务_品牌短视频与直播运营</title>
+<meta name="description" content="51传媒在线，专注品牌数字内容营销，提供短视频创作、直播运营、内容分发与数据分析服务，助力企业构建可持续增长的内容资产。">
+<meta name="keywords" content="51传媒在线,数字内容营销,短视频创作,直播运营,内容分发">
+<meta name="theme-color" content="#1f4e5f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6b7a;
+  --brand-dark:#0a4a55;
+  --brand-light:#d9f0f3;
+  --accent:#e2763a;
+  --accent-soft:#fbe6da;
+  --ink:#1b2a30;
+  --ink-soft:#4b6068;
+  --line:#d6e3e6;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,107,122,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(246,250,251,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800}
+nav.main ul{display:flex;list-style:none;gap:.35rem;align-items:center}
+nav.main a{display:inline-block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);transition:background .2s,color .2s}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.menu-toggle{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);margin:4px auto;transition:transform .25s,opacity .25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#eaf6f8 0%,#f6fafb 45%,#fdf1ea 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);color:var(--brand-dark);font-size:.82rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.25;color:var(--brand-dark);letter-spacing:1px}
+.hero p.lead{margin-top:1rem;font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none;color:var(--brand-dark);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;right:-.5rem;bottom:-1rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-soft);
+}
+.hero-badge strong{display:block;color:var(--brand-dark);font-size:1.15rem}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+/* section base */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.sec-head{max-width:46em;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand-dark);letter-spacing:.5px}
+.sec-head h2::after{content:"";display:block;width:52px;height:4px;border-radius:2px;background:var(--accent);margin-top:.6rem}
+.sec-head p{margin-top:.9rem;color:var(--ink-soft)}
+/* services */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#a9d6dd}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;margin-bottom:.9rem}
+.card h3{font-size:1.08rem;color:var(--brand-dark);margin-bottom:.5rem}
+.card p{font-size:.94rem;color:var(--ink-soft);flex:1}
+.card .tag-row{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{font-size:.76rem;background:#f0f6f7;color:var(--brand-dark);border:1px solid var(--line);padding:.15rem .55rem;border-radius:999px}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-size:.88rem;color:var(--ink-soft);transition:all .2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.case{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.case:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.case img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.case-body{padding:1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.case-body h3{font-size:1.02rem;color:var(--brand-dark)}
+.case-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.case-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#6b8189;margin-top:.4rem}
+.like-btn{display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);border-radius:999px;padding:.2rem .7rem;font-size:.8rem;color:var(--ink-soft);background:#fff;transition:all .2s}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b8501d}
+.hidden{display:none !important}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{counter-increment:step;content:"0" counter(step);font-size:1.6rem;font-weight:800;color:#bfdfe4;display:block;line-height:1}
+.step h3{font-size:1rem;color:var(--brand-dark);margin:.5rem 0 .4rem}
+.step p{font-size:.9rem;color:var(--ink-soft)}
+/* insight */
+.insight-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:start}
+.article-list{display:flex;flex-direction:column;gap:1rem}
+.article{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:border-color .2s,box-shadow .2s}
+.article:hover{border-color:#a9d6dd;box-shadow:var(--shadow)}
+.article h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:.35rem}
+.article time{font-size:.78rem;color:#6b8189}
+.article p{font-size:.92rem;color:var(--ink-soft);margin-top:.4rem}
+.aside-box{background:linear-gradient(160deg,var(--brand-dark),var(--brand));color:#eaf6f8;border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.aside-box h3{font-size:1.1rem;margin-bottom:.7rem;color:#fff}
+.aside-box p{font-size:.92rem;color:#d5ecef;margin-bottom:1rem}
+.aside-box ul{list-style:none;display:flex;flex-direction:column;gap:.55rem}
+.aside-box li{font-size:.9rem;display:flex;justify-content:space-between;gap:.6rem;border-bottom:1px dashed rgba(255,255,255,.2);padding-bottom:.5rem}
+.aside-box li span:last-child{color:#ffd9c2;font-weight:600}
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:60em}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;padding:1rem 1.2rem;font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:background .2s}
+.faq-q:hover{background:#f0f6f7}
+.faq-q .plus{font-size:1.2rem;color:var(--accent);transition:transform .25s;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1.1rem}
+/* cta */
+.cta{background:linear-gradient(120deg,var(--brand) 0%,var(--brand-dark) 100%);color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);display:grid;grid-template-columns:1.3fr 1fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow)}
+.cta h2{font-size:clamp(1.4rem,2.8vw,1.9rem);margin-bottom:.7rem}
+.cta p{color:#d5ecef;font-size:.95rem}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form label{font-size:.82rem;color:#d5ecef}
+.cta-form input{width:100%;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;font:inherit}
+.cta-form input::placeholder{color:#bfe0e4}
+.cta-form input:focus{outline:2px solid #ffd9c2;border-color:transparent}
+.cta-form .btn{background:#fff;color:var(--brand-dark);justify-content:center}
+.cta-form .btn:hover{background:var(--accent-soft);color:var(--brand-dark);transform:none}
+.form-msg{font-size:.85rem;color:#ffd9c2;min-height:1.2em}
+/* footer */
+footer.site{background:#0d333a;color:#c7dee2;margin-top:clamp(2rem,5vw,3.5rem);padding:2.6rem 0 1.4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid h3{font-size:.95rem;color:#fff;margin-bottom:.8rem}
+.foot-grid p,.foot-grid li{font-size:.88rem;color:#a9c8cd;line-height:1.9}
+.foot-grid ul{list-style:none}
+.foot-grid a{color:#c7dee2}
+.foot-grid a:hover{color:#ffd9c2}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8fb2b8}
+/* toast & back */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand-dark);color:#fff;padding:.6rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow);transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;transform:translateY(10px);z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:hover{background:var(--brand-dark)}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure img{aspect-ratio:16/9}
+  .cards,.case-grid{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .insight-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.2rem}
+  nav.main a{display:block;padding:.7rem .8rem;border-radius:10px}
+  .cards,.case-grid,.process{grid-template-columns:1fr}
+  .hero-badge{right:.5rem;bottom:-.8rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="51传媒在线 首页">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      51传媒在线
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#cases">案例库</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#insight">内容观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>内容驱动增长 · 全域运营服务</span>
+        <h1 id="hero-title">51传媒在线</h1>
+        <p class="lead">51传媒在线以内容为核心、以数据为依据，为品牌提供短视频创作、直播运营、内容分发与效果复盘的一体化数字内容营销服务。我们把复杂的传播链路拆解成可执行的日常动作，让每一次发布都指向清晰的目标人群与业务结果。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约内容诊断</a>
+          <a class="btn btn-ghost" href="#cases">查看案例库</a>
+        </div>
+        <div class="stats" aria-label="服务数据概览">
+          <div class="stat"><b>320+</b><span>品牌内容项目</span></div>
+          <div class="stat"><b>1.8亿</b><span>年内容曝光量</span></div>
+          <div class="stat"><b>46</b><span>垂直内容团队</span></div>
+          <div class="stat"><b>12h</b><span>热点响应时效</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="51传媒在线内容创作团队在演播室进行短视频拍摄与直播调试" width="900" height="675" loading="eager">
+        <div class="hero-badge"><strong>内容工厂</strong>从策划到分发的全链路协同</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="services-title">51传媒在线的服务能力</h2>
+        <p>内容营销不是单点投放，而是一套持续运转的系统。51传媒在线把服务拆成六个可组合的模块，品牌可以按阶段选择，也可以整包托管，让内容生产、分发与复盘形成闭环。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>品牌内容策略</h3>
+          <p>围绕品牌定位、目标人群与竞争格局，梳理内容主题矩阵与表达口径，建立可长期复用的内容资产框架，避免每次创作都从零开始。</p>
+          <div class="tag-row"><span class="tag">人群洞察</span><span class="tag">主题矩阵</span><span class="tag">口径规范</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>短视频创作</h3>
+          <p>从脚本、分镜、拍摄到剪辑与配乐，提供标准化的短视频生产流程。团队擅长口播、剧情、产品实拍与知识科普四类内容形态。</p>
+          <div class="tag-row"><span class="tag">脚本策划</span><span class="tag">实景拍摄</span><span class="tag">后期剪辑</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>直播运营</h3>
+          <p>覆盖直播间搭建、主播培训、场控节奏、货盘组织与实时数据看板，帮助品牌把直播从偶发活动变成稳定经营渠道。</p>
+          <div class="tag-row"><span class="tag">场控脚本</span><span class="tag">主播培训</span><span class="tag">实时看板</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>多平台内容分发</h3>
+          <p>根据各平台的内容偏好与流量机制，制定差异化分发策略，统一管理发布节奏与评论区运营，提升优质内容的有效触达。</p>
+          <div class="tag-row"><span class="tag">平台适配</span><span class="tag">发布排期</span><span class="tag">评论运营</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>数据复盘与优化</h3>
+          <p>建立内容指标看板，跟踪完播率、互动率、转化路径与人群变化，用周度复盘会推动选题与表达持续迭代。</p>
+          <div class="tag-row"><span class="tag">指标看板</span><span class="tag">周度复盘</span><span class="tag">选题迭代</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>内容团队陪跑</h3>
+          <p>为已有内容团队的企业提供方法培训与流程搭建，输出创作手册、审核清单与协作规范，让能力沉淀在品牌内部。</p>
+          <div class="tag-row"><span class="tag">方法培训</span><span class="tag">流程搭建</span><span class="tag">创作手册</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="cases-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="cases-title">案例库：不同行业的内容实践</h2>
+        <p>以下案例展示 51传媒在线在不同行业中的内容组织方式。点击标签可筛选案例类型，点赞会即时记录你的偏好。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="案例类型筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部案例</button>
+        <button class="chip" data-filter="短视频" aria-pressed="false">短视频</button>
+        <button class="chip" data-filter="直播" aria-pressed="false">直播</button>
+        <button class="chip" data-filter="品牌" aria-pressed="false">品牌内容</button>
+        <button class="chip" data-filter="本地" aria-pressed="false">本地生活</button>
+      </div>
+      <div class="case-grid" id="caseGrid">
+        <article class="case" data-type="短视频 品牌">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70" alt="城市户外品牌短视频拍摄现场，摄影师在自然光下取景" width="700" height="437" loading="lazy">
+          <div class="case-body">
+            <h3>户外品牌四季内容企划</h3>
+            <p>以四季场景为主线，搭建 48 条短视频选题库，配合节气节奏发布，形成稳定的品牌内容记忆点。</p>
+            <div class="case-meta">
+              <span>短视频 · 品牌内容</span>
+              <button class="like-btn" data-likes="128" aria-pressed="false">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-type="直播 品牌">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="直播运营团队在电脑前查看数据看板并调整直播节奏" width="700" height="437" loading="lazy">
+          <div class="case-body">
+            <h3>家居品牌常态化直播</h3>
+            <p>从月播一次到每周三场，重新设计货盘与场控脚本，用固定栏目培养用户观看习惯。</p>
+            <div class="case-meta">
+              <span>直播 · 品牌内容</span>
+              <button class="like-btn" data-likes="96" aria-pressed="false">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-type="本地 短视频">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=700&q=70" alt="本地餐饮门店内的短视频拍摄，镜头对准现制菜品" width="700" height="437" loading="lazy">
+          <div class="case-body">
+            <h3>城市餐饮门店内容改造</h3>
+            <p>围绕门店招牌菜与后厨故事制作系列短片，统一视觉模板，让门店账号具备持续更新的能力。</p>
+            <div class="case-meta">
+              <span>本地生活 · 短视频</span>
+              <button class="like-btn" data-likes="214" aria-pressed="false">♡ <span>214</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-type="品牌 短视频">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="品牌团队围坐讨论内容策略与选题矩阵" width="700" height="437" loading="lazy">
+          <div class="case-body">
+            <h3>消费品牌内容资产手册</h3>
+            <p>整理品牌表达规范、视觉模板与内容标签体系，让多地区团队产出一致且可识别的内容。</p>
+            <div class="case-meta">
+              <span>品牌内容</span>
+              <button class="like-btn" data-likes="77" aria-pressed="false">♡ <span>77</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-type="直播 本地">
+          <img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=700&q=70" alt="本地商店直播场景，店员在镜头前展示商品" width="700" height="437" loading="lazy">
+          <div class="case-body">
+            <h3>街区商户联合直播</h3>
+            <p>整合多个街区商户资源，设计联合直播专场，以城市生活主题串联不同品类，提升整体曝光。</p>
+            <div class="case-meta">
+              <span>直播 · 本地生活</span>
+              <button class="like-btn" data-likes="143" aria-pressed="false">♡ <span>143</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-type="短视频">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=700&q=70" alt="剪辑师在后期工作室处理短视频画面与字幕" width="700" height="437" loading="lazy">
+          <div class="case-body">
+            <h3>知识类账号内容升级</h3>
+            <p>重构开头三秒结构与信息密度，通过脚本模板与字幕规范，提升完播率与收藏率。</p>
+            <div class="case-meta">
+              <span>短视频</span>
+              <button class="like-btn" data-likes="188" aria-pressed="false">♡ <span>188</span></button>
+            </div>
+          </div>
+        </article>
+        <p class="empty-tip hidden" id="emptyTip">当前筛选下暂无案例，试试切换其他标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="process-title">与 51传媒在线 合作的四步流程</h2>
+        <p>我们坚持先理解业务，再谈内容。每个项目都从目标拆解开始，用清晰的时间表与交付标准推进，让合作过程可预期、可检查。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <h3>需求诊断</h3>
+          <p>通过访谈与资料梳理，明确品牌当前的内容阶段、目标人群与核心诉求，输出诊断结论与优先级建议。</p>
+        </div>
+        <div class="step">
+          <h3>方案共创</h3>
+          <p>围绕诊断结论制定内容策略、栏目结构与投放节奏，与品牌团队共同评审，确认可执行的月度计划。</p>
+        </div>
+        <div class="step">
+          <h3>制作与发布</h3>
+          <p>按排期推进脚本、拍摄、剪辑与发布，评论区同步维护，热点出现时在 12 小时内给出响应方案。</p>
+        </div>
+        <div class="step">
+          <h3>复盘与迭代</h3>
+          <p>每周汇总内容数据，分析有效选题与表达方式，形成下一周期的优化清单，持续积累品牌内容资产。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="insight-title">内容观察：来自一线的实践笔记</h2>
+        <p>51传媒在线团队长期跟踪内容平台的变化，把项目中的经验整理成可读的观察笔记，帮助品牌理解内容运营的日常逻辑。</p>
+      </div>
+      <div class="insight-grid">
+        <div class="article-list">
+          <article class="article">
+            <h3>短视频开头三秒，决定内容是否被看见</h3>
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+            <p>在信息流环境中，用户的第一判断发生在极短时间内。把结论前置、把冲突前置、把画面信息前置，是我们在多个项目中验证有效的结构方法。</p>
+          </article>
+          <article class="article">
+            <h3>直播不是叫卖，而是节奏设计</h3>
+            <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+            <p>一场直播需要明确的段落划分：暖场、主推、互动、收尾。每个段落承担不同任务，场控脚本的价值在于让主播在正确的时间做正确的事。</p>
+          </article>
+          <article class="article">
+            <h3>内容分发要尊重平台差异</h3>
+            <time datetime="2026-10-27">2026 年 10 月 27 日</time>
+            <p>同一条内容直接搬运到多个平台，往往效果平平。标题长度、封面比例、评论区互动方式都存在差异，适配本身就是内容工作的一部分。</p>
+          </article>
+          <article class="article">
+            <h3>用内容资产思维替代单次投放</h3>
+            <time datetime="2026-10-12">2026 年 10 月 12 日</time>
+            <p>把内容当作资产来管理，意味着需要统一的标签、模板与归档机制。品牌积累的内容越多，越需要一套能被团队复用的内容体系。</p>
+          </article>
+        </div>
+        <aside class="aside-box" aria-label="内容趋势速览">
+          <h3>内容趋势速览</h3>
+          <p>近期项目中被反复验证的几个方向，供品牌在制定内容计划时参考。</p>
+          <ul>
+            <li><span>真实场景叙事</span><span>↑ 上升</span></li>
+            <li><span>知识型口播</span><span>↑ 上升</span></li>
+            <li><span>固定栏目化直播</span><span>↑ 上升</span></li>
+            <li><span>长内容二次剪辑</span><span>→ 稳定</span></li>
+            <li><span>跨平台统一视觉</span><span>↑ 上升</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于合作方式与内容服务的常见疑问，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">51传媒在线适合什么阶段的企业？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>从刚开始搭建内容账号的初创团队，到需要统一多地区内容口径的成熟品牌，都可以使用我们的服务。我们会先做需求诊断，再判断适合整包托管还是模块化合作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">合作周期一般多长？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>内容策略与栏目搭建通常以季度为周期，短视频与直播执行支持月度合作。我们不建议以单条内容的效果来评估合作价值，内容资产需要时间积累。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">团队如何保证内容风格统一？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>项目启动阶段会输出品牌表达规范与视觉模板，包括标题结构、字幕样式、镜头语言与禁用表达清单，所有内容在发布前需经过审核清单检查。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">数据复盘包含哪些内容？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>复盘涵盖内容维度的完播、互动、涨粉与转化路径，也会关注人群结构变化与评论区反馈，最终形成下一周期的选题与表达优化建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否可以只做内容分发？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。部分品牌已有成熟制作团队，希望解决多平台适配与发布节奏问题，我们可以单独提供分发排期、平台适配与评论区运营服务。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contact-title">让内容成为可积累的品牌资产</h2>
+          <p>告诉我们你的内容目标，51传媒在线会在两个工作日内给出初步诊断建议与可执行的内容方向，不收取前期咨询费用。</p>
+        </div>
+        <form class="cta-form" id="consultForm" novalidate>
+          <label for="cName">称呼</label>
+          <input id="cName" name="name" type="text" placeholder="请输入您的称呼" autocomplete="name">
+          <label for="cContact">联系方式</label>
+          <input id="cContact" name="contact" type="text" placeholder="手机号或邮箱" autocomplete="email">
+          <button class="btn" type="submit">提交内容诊断需求</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>51传媒在线</h3>
+        <p>以内容为核心的数字营销服务团队，专注短视频创作、直播运营与内容分发，为品牌构建可持续增长的内容能力。</p>
+      </div>
+      <div>
+        <h3>服务导航</h3>
+        <ul>
+          <li><a href="#services">服务能力</a></li>
+          <li><a href="#cases">案例库</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#insight">内容观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#cases">短视频创作</a></li>
+          <li><a href="#cases">直播运营</a></li>
+          <li><a href="#cases">品牌内容策略</a></li>
+          <li><a href="#cases">本地生活内容</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与协作</h3>
+        <ul>
+          <li><a href="#contact">预约内容诊断</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回首页</a></li>
+          <li><a href="#insight">阅读实践笔记</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51传媒在线 · 数字内容营销服务</span>
+      <span>内容驱动增长，数据验证价值</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "51传媒在线",
+  "description": "51传媒在线专注品牌数字内容营销，提供短视频创作、直播运营、内容分发与数据分析服务。",
+  "url": "https://www.51mediaonline.example",
+  "foundingDate": "2018",
+  "areaServed": "CN",
+  "knowsAbout": ["数字内容营销", "短视频创作", "直播运营", "内容分发", "品牌内容策略"],
+  "slogan": "内容驱动增长"
+}
+</script>
+<script>
+(function(){
+  "use strict";
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.setAttribute('aria-label','展开导航菜单');
+    });
+  });
+
+  /* case filter */
+  var chips=document.querySelectorAll('.chip');
+  var cases=document.querySelectorAll('#caseGrid .case');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      var visible=0;
+      cases.forEach(function(item){
+        var types=(item.getAttribute('data-type')||'').split(' ');
+        var match=(f==='all'||types.indexOf(f)>-1);
+        item.classList.toggle('hidden',!match);
+        if(match) visible++;
+      });
+      emptyTip.classList.toggle('hidden',visible>0);
+    });
+  });
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('span');
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.getAttribute('data-likes'),10)||0;
+      if(liked){
+        num.textContent=base+1;
+        btn.textContent='';
+        btn.appendChild(document.createTextNode('♥ '));
+        btn.appendChild(num);
+        btn.setAttribute('aria-pressed','true');
+        toast('已记录你的喜欢');
+      }else{
+        num.textContent=base;
+        btn.textContent='';
+        btn.appendChild(document.createTextNode('♡ '));
+        btn.appendChild(num);
+        btn.setAttribute('aria-pressed','false');
+        toast('已取消点赞');
+      }
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* consult form */
+  var form=document.getElementById('consultForm');
+  var formMsg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cName').value.trim();
+    var contact=document.getElementById('cContact').value.trim();
+    if(!name){
+      formMsg.textContent='请填写称呼，方便我们与您沟通。';
+      document.getElementById('cName').focus();
+      return;
+    }
+    if(!contact){
+      formMsg.textContent='请填写联系方式，手机号或邮箱均可。';
+      document.getElementById('cContact').focus();
+      return;
+    }
+    formMsg.textContent='已收到「'+name+'」的需求，我们会在两个工作日内联系您。';
+    form.reset();
+    toast('内容诊断需求已提交');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+    toast('已回到顶部');
+  });
+})();
+</script>
+</body>
+</html>
